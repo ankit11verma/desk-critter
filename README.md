@@ -6,6 +6,8 @@ A small pixel critter that lives in the corner of your Windows desktop while
 [Claude Code](https://claude.com/claude-code) works. You can switch to other windows
 and still know what Claude is doing:
 
+<p align="center"><img src="assets/demo.gif" width="360" alt="Desk Critter greeting you, reading, searching and editing, asking to run a command, then celebrating when Claude is done"></p>
+
 - **It acts out the work.** It types at a terminal when Claude runs a command, reads a
   page when Claude reads a file, scribbles when Claude edits, and holds a magnifier,
   a globe or a thinking cloud for searches, web lookups and thinking.
@@ -102,6 +104,30 @@ Everything stays on your computer.
 
 If you turned on **Start with Windows**, turn it off from the right-click menu first,
 or delete `Desk Critter.lnk` from your Startup folder (`shell:startup`).
+
+## Updating
+
+To get the latest version, run these in a terminal (or use the `/plugin` menu in
+Claude Code):
+
+```
+claude plugin marketplace update desk-critter
+claude plugin update desk-critter@desk-critter
+```
+
+The new version runs the next time the critter starts.
+
+## For maintainers: releasing
+
+Claude Code only updates installed copies when the version number changes. After
+committing your changes, run:
+
+```
+powershell -File tools\release.ps1 1.1.0 -Push
+```
+
+This sets the version in both manifests, commits, tags `v1.1.0` and pushes. Add
+`-DryRun` to preview the changes first.
 
 ## License
 

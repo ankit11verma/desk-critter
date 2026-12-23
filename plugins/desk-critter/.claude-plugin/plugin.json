@@ -15,5 +15,10 @@
   ],
   "homepage": "https://github.com/ankit11verma/desk-critter",
   "repository": "https://github.com/ankit11verma/desk-critter",
-  "privacyPolicyUrl": "https://github.com/ankit11verma/desk-critter#privacy"
+  "privacyPolicyUrl": "https://github.com/ankit11verma/desk-critter#privacy",
+  "network": {
+    "hosts": [
+      "127.0.0.1:47777"
+    ]
+  }
 }
