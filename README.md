@@ -56,6 +56,8 @@ Everything stays on your computer (see [Privacy](#privacy)). The full script is 
 
 ## Using it
 
+<p align="center"><img src="assets/overview.png" alt="Four moments: the critter scribbling while Claude edits, asking 'Can I run a command?' with Allow and Deny buttons, asking which theme should be the default with answer buttons, and celebrating 'All done!'"></p>
+
 | You see | It means |
 |---|---|
 | Critter typing, reading or scribbling | Claude is working |
