@@ -37,6 +37,21 @@ In Claude Code, run:
 
 The critter appears the next time you start a chat or send a message.
 
+### About the warnings during install
+
+Claude Code shows two warnings when you install Desk Critter:
+
+- **"A hook reads every prompt you send"**: this is how the critter knows a new
+  message has started, so it can start its thinking animation. It doesn't keep or
+  send your prompts anywhere.
+- **"A hook may approve or rewrite every tool call before you're asked"**: this is
+  how your clicks in the bubble reach Claude. The critter only approves or denies
+  something when you click **Allow**, **Deny** or an answer. Otherwise it passes the
+  call through unchanged and Claude Code behaves as usual.
+
+Everything stays on your computer (see [Privacy](#privacy)). The full script is in
+[`plugins/desk-critter/scripts`](plugins/desk-critter/scripts) if you want to check.
+
 ## Using it
 
 | You see | It means |
