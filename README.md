@@ -31,7 +31,7 @@ and still know what Claude is doing:
 In Claude Code, run:
 
 ```
-/plugin marketplace add OWNER/desk-critter
+/plugin marketplace add ankit11verma/desk-critter
 /plugin install desk-critter@desk-critter
 ```
 

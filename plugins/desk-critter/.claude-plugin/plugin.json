@@ -2,7 +2,18 @@
   "name": "desk-critter",
   "version": "1.0.0",
   "description": "A pixel critter that floats on your Windows desktop while Claude Code works: it acts out what Claude is doing, pops up when Claude needs you, lets you answer permission prompts and questions from its bubble, and cheers when Claude is done. Unofficial; not made by Anthropic.",
-  "author": { "name": "Ankit Verma" },
+  "author": {
+    "name": "Ankit Verma"
+  },
   "license": "MIT",
-  "keywords": ["notifications", "desktop", "windows", "permissions", "companion"]
+  "keywords": [
+    "notifications",
+    "desktop",
+    "windows",
+    "permissions",
+    "companion"
+  ],
+  "homepage": "https://github.com/ankit11verma/desk-critter",
+  "repository": "https://github.com/ankit11verma/desk-critter",
+  "privacyPolicyUrl": "https://github.com/ankit11verma/desk-critter#privacy"
 }
