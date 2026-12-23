@@ -1,0 +1,15 @@
+{
+  "name": "desk-critter",
+  "owner": { "name": "Ankit Verma" },
+  "metadata": {
+    "description": "Desk Critter: a desktop companion for Claude Code on Windows."
+  },
+  "plugins": [
+    {
+      "name": "desk-critter",
+      "source": "./plugins/desk-critter",
+      "description": "A pixel critter on your Windows desktop that tells you when Claude Code needs you and lets you answer from its bubble.",
+      "version": "1.0.0"
+    }
+  ]
+}
